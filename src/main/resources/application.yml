@@ -54,7 +54,7 @@ spring:
           brokers: localhost:9093
       bindings:
         processing-in-0:
-          destination: pipeline.validation
+          destination: stage.validation
         processing-out-0:
           destination: pipeline.outcoming
         failed-out-0:
@@ -88,7 +88,7 @@ spring:
           brokers: kafka:9092
       bindings:
         processing-in-0:
-          destination: pipeline.validation
+          destination: stage.validation
         processing-out-0:
           destination: pipeline.outcoming
         failed-out-0:
